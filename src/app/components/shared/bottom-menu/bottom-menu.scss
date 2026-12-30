@@ -1,0 +1,55 @@
+:host {
+  position: fixed;
+  z-index: 10;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
+.bottom-menu {
+  display: flex;
+  box-sizing: border-box;
+  min-height: calc(100px + env(safe-area-inset-bottom, 0px));
+  padding: 8px 8px calc(17px + env(safe-area-inset-bottom, 0px));
+  border-top: 1px solid #e3e1d8;
+  background: #fcfaf5;
+  font-family: Manrope, sans-serif;
+}
+
+.menu-item {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  min-width: 0;
+  min-height: 73px;
+  padding: 6px 2px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: #53665b;
+  font: 500 0.875rem Manrope, sans-serif;
+  text-decoration: none;
+}
+
+.menu-item svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.6;
+}
+
+.menu-item.active {
+  background: #e2e9db;
+  color: #244b3a;
+  font-weight: 700;
+}
+
+.menu-item:focus-visible {
+  outline: 3px solid #244b3a;
+  outline-offset: -3px;
+}

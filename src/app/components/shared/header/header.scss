@@ -1,0 +1,79 @@
+:host {
+  display: block;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 96px;
+  padding: 1rem 1.25rem;
+  box-sizing: border-box;
+  background: #102e25;
+  color: #f7f8f2;
+  font-family: Manrope, sans-serif;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  gap: 0.5rem;
+}
+
+.brand img {
+  flex: none;
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+}
+
+.brand-name {
+  color: #ebdac6;
+  font-size: clamp(1.25rem, 5vw, 2rem);
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+.brand-name strong {
+  color: #fff;
+  font-weight: 800;
+}
+
+.language {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 56px;
+  padding: 0 0.875rem;
+  border: 1px solid #496258;
+  border-radius: 12px;
+  background: #203d34;
+  color: #f7f8f2;
+  font: 500 1rem Manrope, sans-serif;
+  cursor: pointer;
+}
+
+.language svg {
+  width: 24px;
+  height: 24px;
+  stroke: currentColor;
+  stroke-width: 1.6;
+}
+
+.language:focus-visible {
+  outline: 3px solid #fff;
+  outline-offset: 3px;
+}
+
+@media (min-width: 600px) {
+  .header {
+    padding-inline: 1.75rem;
+  }
+}
